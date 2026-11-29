@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brew & Bloom | Good Coffee, Good Mood</title>
+<meta name="description" content="Brew & Bloom, a modern cafe in Tanta serving coffee, drinks and desserts. Open daily 9 AM to 12 AM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header id="top">
+  <div class="wrap nav">
+    <a href="#home" class="logo">Brew <span>&amp;</span> Bloom</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <ul class="links" id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#menu">Our Menu</a></li>
+      <li><a href="#offers">Special Offers</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="#" class="btn btn-primary js-order">Order Now</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+<!-- HOME -->
+<section class="hero ph" id="home" style="--img:var(--img-hero)">
+  <div class="cup" aria-hidden="true">
+    <div class="steam">
+      <i></i>
+      <i></i>
+      <i></i>
+    </div>
+  </div>
+  <div class="wrap">
+    <h1>Good Coffee, Good Mood</h1>
+    <p>
+      Freshly brewed coffee, cold drinks and homemade desserts in a calm, 
+      modern corner of Tanta.
+    </p>
+    <div class="cta">
+      <a href="#" class="btn btn-primary js-order">Order Now</a>
+      <a href="#menu" class="btn btn-ghost">See the Menu</a>
+    </div>
+  </div>
+</section>
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2>A calm place with a good cup</h2>
+      <p class="lead" style="margin-bottom:18px">
+        Brew &amp; Bloom is a modern cafe in Tanta serving coffee, 
+        drinks and desserts in a relaxed, comfortable space. 
+        Come to work, meet friends, or take ten quiet minutes for yourself.
+      </p>
+      <p style="color:var(--muted);max-width:52ch">
+        We keep the menu simple and make every cup fresh, 
+        so whatever you order tastes like it was made for you.
+      </p>
+      <div class="facts">
+        <div>
+          <b>Fresh</b>Brewed to order
+        </div>
+        <div>
+          <b>Homemade</b>Desserts daily
+        </div>
+        <div>
+          <b>9 AM – 12 AM</b>Open every day
+        </div>
+      </div>
+    </div>
+    <div class="photo ph rv" style="--img:var(--img-about)" role="img" aria-label="Inside Brew & Bloom"></div>
+  </div>
+</section>
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="rv">Our Menu</h2>
+    <p class="lead rv">
+      Coffee, drinks and desserts. Pick a category.
+    </p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-t="coffee">
+        Coffee
+      </button>
+      <button class="tab" role="tab" aria-selected="false" data-t="drinks">
+        Drinks
+      </button>
+      <button class="tab" role="tab" aria-selected="false" data-t="desserts">
+        Desserts
+      </button>
+    </div>
+    <div class="items active" id="coffee">
+      <div class="item">
+        <div>
+          <h3>Espresso</h3>
+          <p>Single or double shot</p>
+        </div>
+        <span class="price">40 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Americano</h3>
+          <p>Espresso with hot water</p>
+        </div>
+        <span class="price">45 EGP</span>
+      </div>
+      <div class="item">
+        <div><h3>Cappuccino</h3>
+          <p>Espresso, steamed milk, foam</p>
+        </div>
+        <span class="price">60 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Latte</h3>
+          <p>Smooth, milky, mild</p>
+        </div>
+        <span class="price">65 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Spanish Latte</h3>
+          <p>Sweetened with condensed milk</p>
+        </div>
+        <span class="price">75 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Turkish Coffee</h3>
+          <p>Served the traditional way</p>
+        </div>
+        <span class="price">35 EGP</span>
+      </div>
+    </div>
+    <div class="items" id="drinks">
+      <div class="item">
+        <div>
+          <h3>Iced Latte</h3>
+          <p>Espresso and cold milk over ice</p>
+        </div>
+        <span class="price">70 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Iced Caramel Macchiato</h3>
+          <p>Vanilla, milk, espresso, caramel</p>
+        </div>
+        <span class="price">80 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Fresh Orange Juice</h3>
+          <p>Squeezed when you order</p>
+        </div>
+        <span class="price">50 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Mojito</h3>
+          <p>Lime, mint, soda</p>
+        </div>
+        <span class="price">55 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Hot Chocolate</h3>
+          <p>Rich and creamy</p>
+        </div>
+        <span class="price">60 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Tea</h3>
+          <p>Black, mint or herbal</p>
+        </div>
+        <span class="price">25 EGP</span>
+      </div>
+    </div>
+    <div class="items" id="desserts">
+      <div class="item">
+        <div>
+          <h3>Chocolate Brownie</h3>
+          <p>Warm, with chocolate sauce</p>
+        </div>
+        <span class="price">65 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Cheesecake</h3>
+          <p>Classic, with berry topping</p>
+        </div>
+        <span class="price">80 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Tiramisu</h3>
+          <p>Coffee-soaked, cocoa dusted</p>
+        </div>
+        <span class="price">85 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Croissant</h3>
+          <p>Plain, chocolate or cheese</p>
+        </div>
+        <span class="price">45 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Waffle</h3>
+          <p>Chocolate, honey or fruit</p>
+        </div>
+        <span class="price">90 EGP</span>
+      </div>
+      <div class="item">
+        <div>
+          <h3>Cookies</h3>
+          <p>Baked fresh every day</p>
+        </div>
+        <span class="price">30 EGP</span>
+      </div>
+    </div>
+    <p class="note">
+      Sample items and prices. Replace them with the cafe's real menu.
+    </p>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers">
+  <div class="wrap">
+    <h2 class="rv">Special Offers</h2>
+    <p class="lead rv">Good deals for good moods.</p>
+    <div class="offers-grid">
+      <div class="offer rv">
+        <div>
+          <span class="tag">This week</span>
+          <h3>Coffee + Dessert Combo</h3>
+          <p>
+            Any hot coffee with a slice of cake or a brownie for one 
+            lower price.
+          </p>
+        </div>
+        <a href="#" class="js-order">Order this offer</a>
+      </div>
+      <div class="offer rv">
+        <div>
+          <span class="tag">Daily 9–12</span>
+          <h3>Morning Brew</h3>
+          <p>Every coffee is cheaper before noon.</p>
+        </div>
+        <a href="#" class="js-order">Order now</a>
+      </div>
+      <div class="offer rv">
+        <div>
+          <span class="tag">Bring a friend</span>
+          <h3>2 for 1 Iced Drinks</h3>
+          <p>Buy one iced drink, get the second free on Thursdays.</p>
+        </div>
+        <a href="#" class="js-order">Order now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <h2 class="rv">Gallery</h2>
+    <p class="lead rv">
+      A look at the space, the cups and the sweets.
+    </p>
+    <div class="gal">
+      <div class="ph" style="--img:var(--img-gallery-1)">
+        <span>Our space</span>
+      </div>
+      <div class="ph" style="--img:var(--img-gallery-2)">
+        <span>Latte art</span>
+      </div>
+      <div class="ph" style="--img:var(--img-gallery-3)">
+        <span>Espresso</span>
+      </div>
+      <div class="ph" style="--img:var(--img-gallery-4)">
+        <span>Desserts</span>
+      </div>
+      <div class="ph" style="--img:var(--img-gallery-5)">
+        <span>Iced drinks</span>
+      </div>
+      <div class="ph" style="--img:var(--img-gallery-6)">
+        <span>Cozy corners</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv">Contact Us</h2>
+      <p class="lead">
+        Order, ask, or just say hello. We reply fastest on WhatsApp.
+      </p>
+      <ul class="info">
+        <li><span class="ic">📍</span>
+          <div>
+            <b>Address</b>Tanta, Gharbia
+          </div>
+        </li>
+        <li>
+          <span class="ic">🕘</span>
+          <div>
+            <b>Opening hours</b>Every day, 9 AM to 12 AM
+          </div>
+        </li>
+        <li>
+          <span class="ic">💬</span>
+          <div>
+            <b>WhatsApp</b>
+            <a href="https://wa.me/201064941207" target="_blank" rel="noopener" dir="ltr">01064941207</a>
+          </div>
+        </li>
+      </ul>
+      <a href="#" class="btn btn-dark js-order">Order Now</a>
+    </div>
+    <form id="form" novalidate>
+      <div>
+        <label for="name">Your name</label>
+        <input id="name" autocomplete="name">
+        <div class="err" data-for="name"></div>
+      </div>
+      <div>
+        <label for="msg">Message</label>
+        <textarea id="msg"></textarea>
+        <div class="err" data-for="msg"></div>
+      </div>
+      <button class="btn btn-dark" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <b>Brew &amp; Bloom</b><br>Good Coffee, Good Mood &middot; Tanta, Gharbia<br>
+  <small>&copy; <span id="yr"></span> Brew &amp; Bloom. All rights reserved.</small>
+</footer>
+<a class="wa" href="#" id="waFloat" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24">
+    <path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5-1.6A9.9 9.9 0 1 0 12.04 2zm5.8 14.2c-.25.7-1.4 1.3-1.9 1.35-.5.05-1.1.2-3.7-.8-3.1-1.2-5.1-4.4-5.3-4.6-.15-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.35.8-.35h.55c.18 0 .4-.05.6.45.25.6.85 2.1.9 2.25.07.15.12.33 0 .53-.1.2-.15.33-.3.5l-.45.52c-.15.15-.3.3-.13.6.17.3.75 1.25 1.6 2 1.1.98 2 1.28 2.3 1.43.3.15.47.12.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.4z"/>
+  </svg>
+</a>
+<script src="script.js"></script>
+</body>
+</html>
