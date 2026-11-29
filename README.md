@@ -4,7 +4,7 @@ A modern, responsive landing page for **Brew & Bloom**, a cafe in Tanta, Gharbia
 
 > *Good Coffee, Good Mood*
 
-**Live demo:** https://brew&bloom.vercel.app
+**Live demo:** https://brew-and-bloom-landing-page.vercel.app/
 
 ## Features
 
